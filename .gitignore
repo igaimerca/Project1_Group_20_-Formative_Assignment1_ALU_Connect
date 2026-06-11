@@ -48,3 +48,5 @@ app.*.map.json
 **/ios/Pods/
 **/ios/.symlinks/
 **/macos/Pods/
+config.bat
+node_modules
